@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls al-extension/)",
+      "Bash(ls python/)",
+      "Bash(grep -rn \"docs/\" README.md al-extension/README.md)",
+      "Bash(rm -f documentation-client-python.md suivi-flux-ecriture-bc.md suivi-chaine-complete-live.md)",
+      "Bash(mv api-heures-journalieres.md api.md)",
+      "Bash(mv analyse-risques-couts-business-cases.md analyse-risques.md)",
+      "Bash(rm -f suivi-dashboard-powerbi.md suivi-dashboard-finalisation.md planification-ecarts.md procedure-creation-ressource.md recapitulatif-projet-pointage-facial.md)",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}

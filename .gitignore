@@ -1,0 +1,9 @@
+queue/
+sent/
+*.pkl
+*.npy
+*.dat
+photos/
+__pycache__/
+.env
+*.log
